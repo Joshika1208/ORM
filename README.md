@@ -1,8 +1,10 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 30-11-2026
+## Name: JOSHIKA S
+## Ref.no:26006014
 
 ## AIM
-To develop a Django Application to store and retrieve data from a E-Commerce Website Database for Amazon or Flipkart using Object Relational Mapping(ORM).
+To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
 
 
 ## ENTITY RELATIONSHIP DIAGRAM
